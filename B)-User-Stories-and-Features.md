@@ -20,8 +20,14 @@
     * Crear un thread que revise el conteo de referencias de los punteros y cuando llegue a 0 libere el espacio 
       en memoria.
 
+1. Yo como usuario quiero tener acceso a un servidor para guardar los datos.
+    *
 1. Yo como usuario quiero una interfaz para visualizar como se administra la memoria.
-    * Mostrar lo que está almacenado en el gar
+    * Mostrar lo que está almacenado en el recolector de basura.
+    * Proveer al usuario la opción de conectarse a un servidor remoto para guardar los punteros.
+    * Inicio de sesión para el servidor.
+    * Guardar la conexión dentro de json. 
+
 
 
 
