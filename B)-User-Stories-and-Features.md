@@ -1,3 +1,28 @@
-Hello
+
 # Historias de Usuario y Tareas
+
+1. Yo como usuario quiero una extensión de Visual Studio Code para visualizar el uso de la memoria.
+    * Creación del VSPointer.
+    * Implementación del Garbage Collector.
+    * Una interfaz grafica.
+    * Memoria remota.
+     
+1. Yo como usuario quiero una clase especial de puntero para facilitar el uso de memoria.
+    * Sobrecargar el operador * para almacenar el valor en el puntero.
+    * Sobrecargar el operador & para obtener el valor almacenado. 
+    * Sobrecargar el operador = para copiar la referencia de otro puntero. 
+    * Sobrecargar el operador = para copiar el valor de otro puntero (Si son del mismo tipo).
+    * Eliminar el puntero. 
+
+1. Yo como usuario quiero que la extensión elimine punteros sin referencia para evitar fugas de memoria.
+    * Crear un singleton recolector de basura.
+    * Asignar un ID a los VSPointer.
+    * Crear un thread que revise el conteo de referencias de los punteros y cuando llegue a 0 libere el espacio 
+      en memoria.
+
+1. Yo como usuario quiero una interfaz para visualizar como se administra la memoria.
+    * Mostrar lo que está almacenado en el gar
+
+
+
 # Features
