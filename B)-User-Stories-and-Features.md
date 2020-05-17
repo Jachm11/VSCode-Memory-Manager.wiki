@@ -11,7 +11,7 @@
     * Sobrecargar el operador * para almacenar el valor en el puntero.
     * Sobrecargar el operador & para obtener el valor almacenado. 
     * Sobrecargar el operador = para copiar la referencia de otro puntero. 
-    * Sobrecargar el operador = para copiar el valor de otro puntero (Si son del mismo tipo).
+    * Sobrecargar el operador = para copiar el valor de dato (Si el tipo es compatible).
     * Eliminar el puntero. 
 
 1. Yo como usuario quiero que la extensión elimine punteros sin referencia para evitar fugas de memoria.
@@ -24,7 +24,7 @@
     * Encriptación de contraseña por el algoritmo MD5.
     * Enviar y recibir datos por medio json.
     * Implementar un recolector de basura.
-    * Almacenamiento de datos de varios usuarios
+    * Almacenamiento de datos de varios usuarios.
 
 1. Yo como usuario quiero una interfaz para visualizar como se administra la memoria.
     * Mostrar lo que está almacenado en el recolector de basura.
@@ -36,3 +36,9 @@
 
 
 # Features
+
+## 1. Implementación de un Garbage Collector como parte de una una extención para VSCode (User Stories: 1, 2, 3)
+
+## 1. Mostrar una interfaz grafica (Heap Visualizer) con los VSptr activos (User Storie: 5) 
+
+## 1. Poder utilizar un servidor como memoria remota donde almacenar los punteros (User storie:4 )
