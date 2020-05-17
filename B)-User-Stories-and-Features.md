@@ -31,7 +31,7 @@
     * Proveer al usuario la opción de conectarse a un servidor remoto para guardar los punteros.
     * Inicio de sesión para el servidor.
     * Guardar la conexión dentro de json. 
-    * Implemntar un visualizacion estética
+    * Implementar un visualizacion estética
 
 
 
