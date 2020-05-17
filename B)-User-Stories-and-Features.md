@@ -21,7 +21,11 @@
       en memoria.
 
 1. Yo como usuario quiero tener acceso a un servidor para guardar los datos.
-    *
+    * Encriptación de contraseña por el algoritmo MD5.
+    * Enviar y recibir datos por medio json.
+    * Implementar un recolector de basura.
+    * Almacenamiento de datos de varios usuarios
+
 1. Yo como usuario quiero una interfaz para visualizar como se administra la memoria.
     * Mostrar lo que está almacenado en el recolector de basura.
     * Proveer al usuario la opción de conectarse a un servidor remoto para guardar los punteros.
