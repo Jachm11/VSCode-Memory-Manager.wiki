@@ -5,6 +5,7 @@
 ## Descripción
 
 # Server Manager
+## Descripción
 
-# Algoritmo de encriptacion MD5
+# Algoritmo de encriptacion MD5## Descripción
 
