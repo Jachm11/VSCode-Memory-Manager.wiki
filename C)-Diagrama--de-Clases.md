@@ -1,1 +1,1 @@
-Bonjour
+![](https://github.com/Jachm11/VSCode-Memory-Manager/blob/master/VSCodeMemoryManager.png?raw=true)
