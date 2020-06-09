@@ -10,6 +10,6 @@ Blah blah
 ## Descripción
 Blah blah
 
-# Algoritmo de encriptacion MD5
+# Algoritmo de encriptación MD5
 ## Descripción
 Blah blah
