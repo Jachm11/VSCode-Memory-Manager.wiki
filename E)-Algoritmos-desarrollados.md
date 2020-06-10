@@ -13,10 +13,10 @@ Para mostrar los datos del heap se utilizó un gráfico de barras vertical imple
 
 # Server Manager
 ## Descripción
-Es la clase que maneja la transmisión de mensajes entre los clientes y el servidor. El servidor tiene acceso a 3 funciones: agregar al usuario addUser(), eliminar un usuario deleteUser() y la función principal del ServerManager serverResponse() que recibe el mensaje que llega al servidor y el id del socket por el que llega para identificar el usuario que está haciendo el request y construir la respuesta a partir de la información. Maneja 3 posibles mensajes del cliente:
--Cuando el cliente envía  p "password llama a la función passwordResponse() que revisa si es correcta para dar acceso al cliente.
--Cuando el cliente envía un json con la información, guarda los datos en el usuario respectivo para poder utilizarlos después.
-- Cuando el cliente envía id "id" llama a la función idResponse() que busca la información del usuario que hace el request, busca un puntero con la misma id y si lo encuentra envía los datos en forma de json si no envía notfound.
+Es la clase que maneja la transmisión de mensajes entre los clientes y el servidor. El servidor tiene acceso a 3 funciones: agregar al usuario `addUser()`, eliminar un usuario `deleteUser()` y la función principal del ServerManager `serverResponse()` que recibe el mensaje que llega al servidor y el id del socket por el que llega para identificar el usuario que está haciendo el request y construir la respuesta a partir de la información. Maneja 3 posibles mensajes del cliente:
+-Cuando el cliente envía  p "password llama a la función `passwordResponse()` que revisa si es correcta para dar acceso al cliente.
+-Cuando el cliente envía un json con la información llama a la función `jsonResponse()` guarda los datos en el usuario respectivo para poder utilizarlos después.
+- Cuando el cliente envía id "id" llama a la función `idResponse()` que busca la información del usuario que hace el request, busca un puntero con la misma id y si lo encuentra envía los datos en forma de json si no envía notfound.
 
 Utiliza el algoritmo de encriptación MD5:
 
