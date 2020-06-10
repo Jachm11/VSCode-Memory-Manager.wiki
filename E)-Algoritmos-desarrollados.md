@@ -18,6 +18,6 @@ Es la clase que maneja la transmisión de mensajes entre los clientes y el servi
 -Cuando el cliente envía un json con la información, guarda los datos en el usuario respectivo para poder utilizarlos después.
 - Cuando el cliente envía id "id" llama a la función idResponse() que busca la información del usuario que hace el request, busca un puntero con la misma id y si lo encuentra envía los datos en forma de json si no envía notfound.
 
-# Algoritmo de encriptación MD5 ??
-## Descripción
+Utiliza el algoritmo de encriptación MD5:
+
 El algoritmo se encarga de tomar strings y aplicarle un hash para encriptarlos. Se utiliza para guardar la contraseña en el servidor de forma encriptada y para comparar si la contraseña que envía el cliente es correcta y si se le puede brindar acceso. 
